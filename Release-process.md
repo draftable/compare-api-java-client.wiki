@@ -9,7 +9,8 @@ Instructions assume a correctly configured development environment.
 # Releasing
 
 1. Update the version number in `compare-api-java-client/pom.xml` (but do not commit).
-1. Deploy a new release with Maven: `mvn deploy -P release`
+1. Clean earlier build outputs: `mvn clean`
+1. Deploy a new release with Maven: `mvn deploy -D publish -P release`
 
 # Post-release
 
