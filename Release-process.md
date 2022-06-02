@@ -12,6 +12,8 @@ Instructions assume a correctly configured development environment.
 1. Clean earlier build outputs: `mvn clean`
 1. Deploy a new release with Maven: `mvn deploy -D publish -P release`
 
+Consult the [internal documentation](https://draftable.atlassian.net/wiki/spaces/Products/pages/1068498945/Client+Libraries) (Draftable employees only) for credentials suitable for publishing.
+
 # Post-release
 
 1. Increment the version number in `compare-api-java-client/pom.xml` and add a `-SNAPSHOT` suffix.
